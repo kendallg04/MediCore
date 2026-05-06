@@ -94,40 +94,111 @@ body {
     background: var(--primary-dark);
 }
 
-/* ── PLACEHOLDER ── */
-.placeholder {
+/* ── HERO ── */
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #E0F4FF 0%, #F0F9FF 100%);
     display: flex;
     align-items: center;
-    justify-content: center;
-    min-height: 100vh;
-    padding-top: 70px;
-    background: linear-gradient(135deg, #E0F4FF 0%, #F0F9FF 100%);
+    padding: 100px 2rem 4rem;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-.placeholder-content {
-    text-align: center;
+.hero-content {
+    flex: 1;
 }
 
-.placeholder-content .logo-icon {
-    font-size: 4rem;
-    display: block;
-    margin-bottom: 1rem;
-}
-
-.placeholder-content h1 {
+.hero-content h1 {
     font-size: 3rem;
     font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: var(--dark);
+}
+
+.highlight {
     color: var(--primary);
-    margin-bottom: 0.5rem;
 }
 
-.placeholder-content p {
-    color: var(--gray);
+.hero-content p {
     font-size: 1.1rem;
+    color: var(--gray);
+    margin-bottom: 2rem;
+    max-width: 500px;
 }
 
-.dev-note {
-    margin-top: 1rem;
-    font-style: italic;
-    color: var(--secondary);
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 20px 60px rgba(0, 119, 182, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 280px;
+}
+
+.hero-stat {
+    display: flex;
+    flex-direction: column;
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--gray);
 }
