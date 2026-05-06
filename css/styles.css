@@ -1,0 +1,64 @@
+/* ============================================
+   MEDICORE - Sistema de Gestión Médica
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #0077B6;
+    --primary-dark: #005F92;
+    --secondary: #00B4D8;
+    --accent: #90E0EF;
+    --white: #FFFFFF;
+    --gray-light: #F0F4F8;
+    --gray: #6B7280;
+    --dark: #1E293B;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* ── PLACEHOLDER ── */
+.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #E0F4FF 0%, #F0F9FF 100%);
+}
+
+.placeholder-content {
+    text-align: center;
+}
+
+.logo-icon {
+    font-size: 4rem;
+    color: var(--primary);
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.placeholder-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+}
+
+.placeholder-content p {
+    color: var(--gray);
+    font-size: 1.1rem;
+}
+
+.dev-note {
+    margin-top: 1rem;
+    font-style: italic;
+    color: var(--secondary);
+}
