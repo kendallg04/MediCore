@@ -2,17 +2,128 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medicore - Sistema de Gestión Médica</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <main class="placeholder">
-        <div class="placeholder-content">
-            <span class="logo-icon">&#9877;</span>
-            <h1>Medicore</h1>
-            <p>Sistema de Gestión Médica</p>
-            <p class="dev-note">Proyecto en desarrollo...</p>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">&#9877;</span>
+                <span class="logo-text">Medicore</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="nav-btn">Iniciar Sesión</button>
         </div>
-    </main>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Gestión Médica <span class="highlight">Inteligente</span></h1>
+            <p>Optimiza la administración de tu clínica con nuestra plataforma integral. Citas, historiales y más, en un solo lugar.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Comenzar Gratis</button>
+                <button class="btn-secondary">Ver Demo</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-card">
+                <div class="hero-stat">
+                    <span class="stat-number">2,500+</span>
+                    <span class="stat-label">Médicos registrados</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Satisfacción</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number">50K+</span>
+                    <span class="stat-label">Pacientes atendidos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="servicios">
+        <div class="section-header">
+            <h2>Nuestros Servicios</h2>
+            <p>Todo lo que necesitas para gestionar tu consulta médica</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">&#128197;</div>
+                <h3>Gestión de Citas</h3>
+                <p>Agenda y administra citas médicas de forma sencilla y eficiente.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">&#128203;</div>
+                <h3>Historial Clínico</h3>
+                <p>Accede al historial completo de cada paciente en segundos.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">&#128138;</div>
+                <h3>Recetas Digitales</h3>
+                <p>Genera y envía recetas médicas digitales de forma segura.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">&#128202;</div>
+                <h3>Reportes y Estadísticas</h3>
+                <p>Obtén informes detallados sobre el desempeño de tu clínica.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contacto">
+        <div class="section-header">
+            <h2>Contáctanos</h2>
+            <p>Estamos listos para ayudarte a transformar tu clínica</p>
+        </div>
+        <div class="contact-container">
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" placeholder="Dr. Juan Pérez" />
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" placeholder="doctor@clinica.com" />
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="4" placeholder="¿En qué podemos ayudarte?"></textarea>
+                </div>
+                <!-- BUG: color de fondo claro genera bajo contraste con texto blanco -->
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">&#9877;</span>
+                <span class="logo-text">Medicore</span>
+            </div>
+            <p>&#169; 2025 Medicore. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Privacidad</a>
+                <a href="#">Términos</a>
+                <a href="#">Soporte</a>
+            </div>
+        </div>
+    </footer>
+
 </body>
 </html>
