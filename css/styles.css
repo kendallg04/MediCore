@@ -313,10 +313,9 @@ body {
     border-color: var(--primary);
 }
 
-/* BUG: color demasiado claro, falla contraste WCAG con texto blanco (#A0C4D8 sobre blanco = ratio 2.1:1) */
 .btn-submit {
     width: 100%;
-    background: #A0C4D8;
+    background: var(--primary);
     color: var(--white);
     border: none;
     padding: 0.9rem;
@@ -328,7 +327,7 @@ body {
 }
 
 .btn-submit:hover {
-    background: #85b3c9;
+    background: var(--primary-dark);
 }
 
 /* ── FOOTER ── */
