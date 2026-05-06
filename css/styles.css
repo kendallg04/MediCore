@@ -186,6 +186,7 @@ body {
 }
 
 .hero-stat {
+
     display: flex;
     flex-direction: column;
     border-left: 4px solid var(--primary);
@@ -201,4 +202,36 @@ body {
 .stat-label {
     font-size: 0.9rem;
     color: var(--gray);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding-top: 100px;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-card {
+        min-width: unset;
+        width: 100%;
+    }
 }
